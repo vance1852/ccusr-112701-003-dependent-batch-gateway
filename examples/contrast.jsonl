@@ -1,0 +1,3 @@
+{"at": 1, "kind": "batch", "id": "C", "deadline": 5, "nodes": [{"id": "p", "backend": "proof", "method": "read", "deadline": 3}, {"id": "w", "backend": "decision", "method": "write", "deadline": 4, "from_result": "p.scope", "operation": "c"}]}
+{"at": 2, "kind": "observed", "batch": "C", "node": "p", "stage": "done", "scope": "cached", "quality": "fallback"}
+{"at": 4, "kind": "resume", "batch": "C", "position": 0}

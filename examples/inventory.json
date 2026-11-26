@@ -1,0 +1,21 @@
+{
+  "backends": {
+    "catalog": {
+      "slots": 1
+    },
+    "proof": {
+      "slots": 1
+    },
+    "decision": {
+      "slots": 1
+    }
+  },
+  "tenant": {
+    "workbench": {
+      "allowed": [
+        "read",
+        "submit"
+      ]
+    }
+  }
+}

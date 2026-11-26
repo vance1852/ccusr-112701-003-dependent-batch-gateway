@@ -1,0 +1,11 @@
+{"at": 1, "kind": "batch", "id": "A", "deadline": 12, "nodes": [{"id": "proof", "backend": "proof", "method": "read", "deadline": 7, "version": 6}, {"id": "recent", "backend": "catalog", "method": "read", "deadline": 4}, {"id": "apply", "backend": "decision", "method": "write", "deadline": 10, "from_result": "proof.scope", "operation": "a-1"}]}
+{"at": 1, "kind": "batch", "id": "B", "deadline": 13, "nodes": [{"id": "proof", "backend": "proof", "method": "read", "deadline": 8, "version": 6}, {"id": "apply", "backend": "decision", "method": "write", "deadline": 11, "from_result": "proof.scope", "operation": "b-1"}]}
+{"at": 2, "kind": "observed", "batch": "A", "node": "proof", "stage": "accepted"}
+{"at": 3, "kind": "socket_closed", "batch": "B"}
+{"at": 4, "kind": "observed", "batch": "A", "node": "recent", "stage": "unknown"}
+{"at": 5, "kind": "observed", "batch": "A", "node": "proof", "stage": "done", "scope": "E7", "quality": "verified"}
+{"at": 6, "kind": "observed", "batch": "A", "node": "apply", "stage": "accepted", "operation": "a-1"}
+{"at": 7, "kind": "socket_closed", "batch": "A"}
+{"at": 8, "kind": "proof_update", "version": 7, "scope": "E8"}
+{"at": 9, "kind": "resume", "batch": "A", "position": 1}
+{"at": 10, "kind": "observed", "batch": "A", "node": "apply", "stage": "durable", "operation": "a-1", "scope": "E7"}
